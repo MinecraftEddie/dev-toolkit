@@ -1,0 +1,5 @@
+{
+  "name": "dev-toolkit",
+  "description": "Anti-hallucination context guard, multi-terminal sync, GitHub search, and project skill creator.",
+  "version": "1.0.0"
+}

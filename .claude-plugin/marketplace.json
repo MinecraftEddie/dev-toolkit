@@ -1,0 +1,16 @@
+{
+  "name": "dev-toolkit",
+  "description": "Development toolkit: anti-hallucination guard, multi-terminal sync, GitHub search, and skill creator.",
+  "owner": {
+    "name": "edouard667"
+  },
+  "plugins": [
+    {
+      "name": "dev-toolkit",
+      "description": "Anti-hallucination context guard, multi-terminal sync, GitHub search, and project skill creator — all in one plugin.",
+      "version": "1.0.0",
+      "category": "development",
+      "keywords": ["context", "hallucination", "sync", "github", "skills", "trading"]
+    }
+  ]
+}
